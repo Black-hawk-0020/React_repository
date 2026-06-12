@@ -1,7 +1,8 @@
 import "./App.css";
+import{PostsComponent}from "./components/PostsComponent"
 
-function App() {
-  return <h1 className="text-3xl font-bold underline">Hello world!</h1>;
-}
+
+function App() { 
+return <PostsComponent/>}
 
 export default App;
