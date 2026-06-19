@@ -1,1 +1,5 @@
 @import "tailwindcss";
+
+div {
+  margin: 5px;
+}

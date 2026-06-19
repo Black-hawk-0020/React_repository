@@ -1,7 +1,8 @@
 import "./App.css";
+import { ProductsComponent } from "./components/ProductsComponet";
 
 function App() {
-  return <h1 className="text-3xl font-bold underline">Hello world!</h1>;
+  return <ProductsComponent />;
 }
 
 export default App;
