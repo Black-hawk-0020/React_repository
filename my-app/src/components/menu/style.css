@@ -1,0 +1,10 @@
+li{
+    display: inline-block;
+    margin: 10px 20px;
+    padding: 1px 5px;
+    border: 1px solid;
+    cursor: pointer;
+}
+hr{
+    height: 2px;
+}
